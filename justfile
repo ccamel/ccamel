@@ -40,6 +40,10 @@ format-readme:
 lint-readme:
     npx --yes prettier@3.0.3 README.md --check
 
+# Refresh the profile's public GitHub constellation.
+update-constellations *args:
+    python3 .github/scripts/update_constellations.py {{ args }}
+
 # Check GitHub Actions workflows.
 lint-actions:
     actionlint -color

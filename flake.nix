@@ -36,7 +36,10 @@
               pkgs.nodejs_24
               pkgs.nixfmt
               pkgs.prettier
-              pkgs.python3
+              (pkgs.python3.withPackages (ps: [
+                ps.networkx
+                ps.numpy
+              ]))
               pkgs.ruff
               pkgs.statix
               pkgs.uv

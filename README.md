@@ -196,6 +196,10 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
 - [`mixsoulgithub/graph-tui`](https://github.com/mixsoulgithub/graph-tui) (1 week ago) • A terminal graph editor with infinite canvas and vim like editing experience.
 - [`KevenGoncalves/lig`](https://github.com/KevenGoncalves/lig) (1 week ago) • IDE-style autocomplete for your terminal on macOS, Linux and Windows.
 
+## Constellations
+
+![Map of my public GitHub ecosystem: featured works and communities linked by contributions, follows, forks, shared stars, and GitHub topics.](./constellations/map.svg)
+
 ## Geek memorabilia
 
 <!-- my-badges start -->

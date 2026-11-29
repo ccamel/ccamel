@@ -174,6 +174,10 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
 - [`{{.Repo.Name}}`]({{.Repo.URL}}) ({{humanize .StarredAt}}){{if .Repo.Description}} • {{.Repo.Description}}{{end}}
 {{- end}}
 
+## Constellations
+
+![Map of my public GitHub ecosystem: featured works and communities linked by contributions, follows, forks, shared stars, and GitHub topics.](./constellations/map.svg)
+
 ## Geek memorabilia
 
 [!-- my-badges start --]
