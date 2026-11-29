@@ -149,7 +149,7 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
   </tr>
 </table>
 
-## Latest releases I've contributed to
+## Works in motion
 
 <ul>
 {{range recentReleases 10}}
@@ -157,12 +157,12 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
 {{- end}}
 </ul>
 
-## My Latest Blog Posts
+## Marginalia
 {{range rss "https://medium.com/feed/@camel.christophe" 5}}
 - [{{.Title}}]({{.URL}})
 {{- end}}
 
-## My Latest Gists
+## Loose bits
 {{range gists 7}}
 {{if .Description -}}
 - [{{.Description}}]({{.URL}}) ({{humanize .CreatedAt}})

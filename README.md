@@ -149,7 +149,7 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
   </tr>
 </table>
 
-## Latest releases I've contributed to
+## Works in motion
 
 <ul>
 
@@ -165,7 +165,7 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
   <li><code><a href="https://github.com/ccamel/playground-elm">ccamel/playground-elm</a></code>&nbsp;<a href="https://github.com/ccamel/playground-elm/releases/tag/v3.14.0"><img align="center" alt="v3.14.0" src="https://img.shields.io/static/v1?label=&message=v3.14.0&color=gray&style=flat-square" /></a>&nbsp;•&nbsp; :balloon: My playground for playing with elm-lang</li>
 </ul>
 
-## My Latest Blog Posts
+## Marginalia
 
 - [Axone’s architecture, for the curious buildlr](https://blog.axone.xyz/axones-architecture-for-the-curious-buildlr-2367c41c8dff?source=rss-79c7e8ef7569------2)
 - [The Power of Machines, the Duty of Humans](https://blog.axone.xyz/the-power-of-machines-the-duty-of-humans-8d9e664ce3d1?source=rss-79c7e8ef7569------2)
@@ -173,7 +173,7 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
 - [Beyond Traditional Governance: Embracing On-Chain with OKP4 (3/3)](https://blog.axone.xyz/beyond-traditional-governance-embracing-on-chain-with-okp4-3-3-424f7a8eb2fc?source=rss-79c7e8ef7569------2)
 - [Beyond Traditional Governance: Embracing On-Chain with OKP4 (2/3)](https://blog.axone.xyz/beyond-traditional-governance-embracing-on-chain-with-okp4-2-3-17237d68033c?source=rss-79c7e8ef7569------2)
 
-## My Latest Gists
+## Loose bits
 
 - [🐑 An opinionated HerdR launcher for how I currently do multi-agent dev in Git repos](https://gist.github.com/46a021372c326f31fdb3b5a55b238214) (4 months ago)
 - [My personal archive of surrealist prompts](https://gist.github.com/4bed0857811867dcdb5491bfdc975578) (1 year ago)
