@@ -19,6 +19,7 @@ Repos:
 * <a href="https://github.com/ccamel/prest">ccamel/prest: ★2</a>
 * <a href="https://github.com/ccamel/amimart">ccamel/amimart: ★2</a>
 * <a href="https://github.com/ccamel/erlang-event-sourcing-xp">ccamel/erlang-event-sourcing-xp: ★2</a>
+* <a href="https://github.com/ccamel/agent-self-help">ccamel/agent-self-help: ★2</a>
 * <a href="https://github.com/ccamel/react-starter-kit">ccamel/react-starter-kit: ★1</a>
 * <a href="https://github.com/ccamel/silk">ccamel/silk: ★1</a>
 * <a href="https://github.com/ccamel/crud">ccamel/crud: ★1</a>

@@ -4,7 +4,7 @@
 
 Repos:
 
-* <a href="https://github.com/realopslabs/kubeledger">realopslabs/kubeledger: ★485</a>
+* <a href="https://github.com/realopslabs/kubeledger">realopslabs/kubeledger: ★486</a>
 * <a href="https://github.com/ccamel/go-graphql-subscription-example">ccamel/go-graphql-subscription-example: ★48</a>
 * <a href="https://github.com/ccamel/playground-binding.scala">ccamel/playground-binding.scala: ★35</a>
 * <a href="https://github.com/ccamel/playground-elm">ccamel/playground-elm: ★29</a>
@@ -25,6 +25,7 @@ Repos:
 * <a href="https://github.com/ccamel/prest">ccamel/prest: ★2</a>
 * <a href="https://github.com/ccamel/amimart">ccamel/amimart: ★2</a>
 * <a href="https://github.com/ccamel/erlang-event-sourcing-xp">ccamel/erlang-event-sourcing-xp: ★2</a>
+* <a href="https://github.com/ccamel/agent-self-help">ccamel/agent-self-help: ★2</a>
 * <a href="https://github.com/ccamel/react-starter-kit">ccamel/react-starter-kit: ★1</a>
 * <a href="https://github.com/ccamel/silk">ccamel/silk: ★1</a>
 * <a href="https://github.com/ccamel/crud">ccamel/crud: ★1</a>
