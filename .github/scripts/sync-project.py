@@ -63,7 +63,9 @@ def sync():
         for repo in page:
             if repo["owner"]["login"].lower() != OWNER or repo["fork"] or repo["archived"]:
                 continue
-            endpoints = ("issues", "pulls") if repo["has_issues"] else ("pulls",)
+            endpoints = [endpoint for endpoint, enabled in (
+                ("issues", repo["has_issues"]), ("pulls", repo["has_pull_requests"])
+            ) if enabled]
             for endpoint in endpoints:
                 for item_page in pages(f"/repos/{repo['full_name']}/{endpoint}?state=open&per_page=100"):
                     for item in item_page:

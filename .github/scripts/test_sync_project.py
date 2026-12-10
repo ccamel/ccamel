@@ -12,8 +12,11 @@ spec.loader.exec_module(sync_project)
 
 class SyncProjectTest(unittest.TestCase):
     def test_adds_issues_and_dependabot_prs_without_duplicates(self):
-        repo = {"owner": {"login": "ccamel"}, "fork": False, "archived": False, "has_issues": True, "full_name": "ccamel/repo"}
+        repo = {"owner": {"login": "ccamel"}, "fork": False, "archived": False, "has_issues": True,
+                "has_pull_requests": True, "full_name": "ccamel/repo"}
         no_issues = dict(repo, has_issues=False, full_name="ccamel/no-issues")
+        no_pulls = dict(repo, has_pull_requests=False, full_name="ccamel/no-pulls")
+        neither = dict(repo, has_issues=False, has_pull_requests=False, full_name="ccamel/neither")
         project = [{"data": {"user": {"projectV2": {"id": "project-id", "items": {"nodes": [
             {"content": {"id": "existing-issue"}}, {"content": {"id": "existing-pr"}}, {"content": None}
         ]}}}}}]
@@ -24,10 +27,12 @@ class SyncProjectTest(unittest.TestCase):
             if args[:2] == ("api", "graphql"):
                 return "{}" if any(arg.startswith("query=mutation") for arg in args) else json.dumps(project)
             if args[-1].startswith("/user/repos?"):
-                return json.dumps([[repo, no_issues, dict(repo, fork=True), dict(repo, archived=True)]])
+                return json.dumps([[no_pulls, neither, repo, no_issues, dict(repo, fork=True), dict(repo, archived=True)]])
             if "/repo/issues?" in args[-1]:
                 return json.dumps([[{"node_id": "existing-issue"}, {"node_id": "new-issue"},
                                     {"node_id": "pr-as-issue", "pull_request": {}}]])
+            if "/no-pulls/issues?" in args[-1]:
+                return json.dumps([[{"node_id": "issue-no-pulls"}]])
             if "/repo/pulls?" in args[-1]:
                 return json.dumps([[{"node_id": "existing-pr"}, {"node_id": "dependabot-pr",
                                     "user": {"login": "dependabot[bot]"}}]])
@@ -39,8 +44,9 @@ class SyncProjectTest(unittest.TestCase):
             sync_project.sync()
         additions = [call for call in calls if any(arg.startswith("query=mutation") for arg in call)]
         self.assertEqual({arg for call in additions for arg in call if arg.startswith("contentId=")},
-                         {"contentId=new-issue", "contentId=dependabot-pr", "contentId=pr-no-issues"})
-        self.assertEqual(len(additions), 3)
+                         {"contentId=issue-no-pulls", "contentId=new-issue", "contentId=dependabot-pr",
+                          "contentId=pr-no-issues"})
+        self.assertEqual(len(additions), 4)
         for call in additions:
             self.assertIn("projectId=project-id", call)
 
