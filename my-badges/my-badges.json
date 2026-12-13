@@ -38,14 +38,14 @@
     "id": "morning-commits",
     "tier": 0,
     "desc": "I commit in the morning.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/ccamel/chez-ccamel/commit/b33ecac88470b051098141d171e68f522ee4f048\">b33ecac</a>\n- <a href=\"https://github.com/ccamel/ccamel/commit/eadfab7a11d173fcc13cd497779fd0db226af063\">eadfab7</a>\n- <a href=\"https://github.com/ccamel/ccamel/commit/ea1d6b1362baa896e1351c3c0f7976b89e0f64a9\">ea1d6b1</a>\n- <a href=\"https://github.com/ccamel/ccamel/commit/71cb0e5ab9d3f3c804cd3023ae0486ca41c805cf\">71cb0e5</a>\n- <a href=\"https://github.com/ccamel/ccamel/commit/4fe8d30b5e10e171ae04a4b9362bf0d905f8e1f9\">4fe8d30</a>\n- <a href=\"https://github.com/ccamel/ccamel/commit/ae0e9f13aa048d0fd78592d39f156c5a39f61c31\">ae0e9f1</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/ccamel/terraforming-chez-moi/commit/197fab63597bd7e2ecac299b00b2cd6812481232\">197fab6</a>\n- <a href=\"https://github.com/ccamel/terraforming-chez-moi/commit/1d60786e005ad5e4cd1c1d40a7b7d0eb8be73a76\">1d60786</a>\n- <a href=\"https://github.com/ccamel/chez-ccamel/commit/7cd44f4de84ced0ff479137d3e0199eaf0bd0a56\">7cd44f4</a>\n- <a href=\"https://github.com/ccamel/chez-ccamel/commit/b33ecac88470b051098141d171e68f522ee4f048\">b33ecac</a>\n- <a href=\"https://github.com/ccamel/ccamel/commit/eadfab7a11d173fcc13cd497779fd0db226af063\">eadfab7</a>\n- <a href=\"https://github.com/ccamel/ccamel/commit/ea1d6b1362baa896e1351c3c0f7976b89e0f64a9\">ea1d6b1</a>",
     "image": "https://my-badges.github.io/my-badges/morning-commits.png"
   },
   {
     "id": "evening-commits",
     "tier": 0,
     "desc": "I commit in the evening.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/ccamel/terraforming-chez-moi/commit/d938bf684ce4de4f982a3c07e9e7ed83aa8ff288\">d938bf6</a>\n- <a href=\"https://github.com/ccamel/playground-protoactor.go/commit/1b2c51fd790065564f319862317e7b4cafd12106\">1b2c51f</a>\n- <a href=\"https://github.com/ccamel/terraforming-chez-moi/commit/a10e3508f0da24bf9bb94d711626e1041f040440\">a10e350</a>\n- <a href=\"https://github.com/ccamel/playground-protoactor.go/commit/bf7f41ee56bb1679afb83e1ff46f9dcb684a3b66\">bf7f41e</a>\n- <a href=\"https://github.com/ccamel/chez-ccamel/commit/c2a8548d5895bd45a757de59f1e8ddde41bb16f7\">c2a8548</a>\n- <a href=\"https://github.com/ccamel/playground-protoactor.go/commit/0bf3cfa48b75601e58925d4e9f19415eb08bd93b\">0bf3cfa</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/ccamel/playground-protoactor.go/commit/d4e18f8e6e898cb28d5ed17fde744ed3ae8f6472\">d4e18f8</a>\n- <a href=\"https://github.com/ccamel/playground-elm/commit/7bc4da690bf6c2a4ded116d070efe430c12703ab\">7bc4da6</a>\n- <a href=\"https://github.com/ccamel/playground-elm/commit/fa420eccb3e7cba787caa851ddb47c12a8d60acc\">fa420ec</a>\n- <a href=\"https://github.com/ccamel/erlang-event-sourcing-xp/commit/2e1af1f5445f0d2e29d348a5c983cfc064ec484d\">2e1af1f</a>\n- <a href=\"https://github.com/ccamel/playground-protoactor.go/commit/86c377dc0295318eaa6fce307f275239e089d838\">86c377d</a>\n- <a href=\"https://github.com/ccamel/terraforming-chez-moi/commit/d938bf684ce4de4f982a3c07e9e7ed83aa8ff288\">d938bf6</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
   },
   {
@@ -136,7 +136,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"add\".",
-    "body": "My favorite commit message words are:\n\n1. add (used 2257 times)\n2. update (used 1395 times)\n3. request (used 1121 times)\n4. merge (used 1120 times)\n5. pull (used 1116 times)",
+    "body": "My favorite commit message words are:\n\n1. add (used 2269 times)\n2. update (used 1411 times)\n3. request (used 1139 times)\n4. merge (used 1138 times)\n5. pull (used 1135 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
