@@ -147,6 +147,14 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
       <p>My portable digital habitat. Tools, habits, and environments, distilled into Nix.</p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ccamel/herdr-jupiter-8">🎹 Jupiter-8</a></h3>
+      <p><img src="https://img.shields.io/github/stars/ccamel/herdr-jupiter-8?style=social" alt="stars"/></p>
+      <p>A vintage synth as a home for live agents. A Herdr layout inspired by the Roland Jupiter-8, with eight voices per bank.</p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## Works in motion
