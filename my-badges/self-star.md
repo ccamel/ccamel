@@ -1,5 +1,5 @@
-<img src="https://my-badges.github.io/my-badges/self-star.png" alt="I&apos;ve starred 15 my own repositories." title="I&apos;ve starred 15 my own repositories." width="128">
-<strong>I&apos;ve starred 15 my own repositories.</strong>
+<img src="https://my-badges.github.io/my-badges/self-star.png" alt="I&apos;ve starred 16 my own repositories." title="I&apos;ve starred 16 my own repositories." width="128">
+<strong>I&apos;ve starred 16 my own repositories.</strong>
 <br><br>
 
 - <a href="https://github.com/ccamel/playground-binding.scala">ccamel/playground-binding.scala</a>
@@ -17,6 +17,7 @@
 - <a href="https://github.com/ccamel/bobinerie">ccamel/bobinerie</a>
 - <a href="https://github.com/ccamel/egoless-agency">ccamel/egoless-agency</a>
 - <a href="https://github.com/ccamel/agent-self-help">ccamel/agent-self-help</a>
+- <a href="https://github.com/ccamel/herdr-jupiter-8">ccamel/herdr-jupiter-8</a>
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>

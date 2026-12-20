@@ -4,7 +4,7 @@
 
 Commits:
 
-- <a href="https://github.com/ccamel/agent-self-help/commit/3631aa07652dd1da476f2bb799bafc097145df3f">3631aa0</a>: chore(release): relationships 0.1.0
+- <a href="https://github.com/ccamel/agent-self-help/commit/9fea8830bf699500a1a5be0d8d5aaf2bf05a25fa">9fea883</a>: chore(release): curiosity 0.1.0
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
