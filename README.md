@@ -161,10 +161,10 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
 
 <ul>
 
-  <li><code><a href="https://github.com/ccamel/chez-ccamel">ccamel/chez-ccamel</a></code>&nbsp;<a href="https://github.com/ccamel/chez-ccamel/releases/tag/v2026.12.11"><img align="center" alt="v2026.12.11" src="https://img.shields.io/static/v1?label=&message=v2026.12.11&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;🏡 My personal Nix environments (dev / devops / agentic) managed by home-manager</li>
-  <li><code><a href="https://github.com/JtheGunner/ha-github-pulse">JtheGunner/ha-github-pulse</a></code>&nbsp;<a href="https://github.com/JtheGunner/ha-github-pulse/releases/tag/v1.7.0"><img align="center" alt="v1.7.0" src="https://img.shields.io/static/v1?label=&message=v1.7.0&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;Home Assistant integration for GitHub account and repository activity: contributions, languages, CI state and custom queries</li>
+  <li><code><a href="https://github.com/JtheGunner/ha-github-pulse">JtheGunner/ha-github-pulse</a></code>&nbsp;<a href="https://github.com/JtheGunner/ha-github-pulse/releases/tag/v1.8.0"><img align="center" alt="v1.8.0" src="https://img.shields.io/static/v1?label=&message=v1.8.0&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;Home Assistant integration for GitHub account and repository activity: contributions, languages, CI state and custom queries</li>
+  <li><code><a href="https://github.com/ccamel/chez-ccamel">ccamel/chez-ccamel</a></code>&nbsp;<a href="https://github.com/ccamel/chez-ccamel/releases/tag/v2026.12.18"><img align="center" alt="v2026.12.18" src="https://img.shields.io/static/v1?label=&message=v2026.12.18&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;🏡 My personal Nix environments (dev / devops / agentic) managed by home-manager</li>
+  <li><code><a href="https://github.com/ccamel/agent-self-help">ccamel/agent-self-help</a></code>&nbsp;<a href="https://github.com/ccamel/agent-self-help/releases/tag/curiosity-v0.1.0"><img align="center" alt="curiosity-v0.1.0" src="https://img.shields.io/static/v1?label=&message=curiosity-v0.1.0&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;🧘 personal development skills for artificial minds.</li>
   <li><code><a href="https://github.com/DREwX-code/greasyfork-premium">DREwX-code/greasyfork-premium</a></code>&nbsp;<a href="https://github.com/DREwX-code/greasyfork-premium/releases/tag/v1.4.2"><img align="center" alt="v1.4.2" src="https://img.shields.io/static/v1?label=&message=v1.4.2&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;Premium enhancement of the Greasy Fork interface: light/dark themes, optimized UI, and features designed for more efficient daily use.</li>
-  <li><code><a href="https://github.com/ccamel/agent-self-help">ccamel/agent-self-help</a></code>&nbsp;<a href="https://github.com/ccamel/agent-self-help/releases/tag/relationships-v0.1.0"><img align="center" alt="relationships-v0.1.0" src="https://img.shields.io/static/v1?label=&message=relationships-v0.1.0&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;🧘 personal development skills for artificial minds.</li>
   <li><code><a href="https://github.com/brume256/wallet2">brume256/wallet2</a></code>&nbsp;<a href="https://github.com/brume256/wallet2/releases/tag/v2.0.4"><img align="center" alt="v2.0.4" src="https://img.shields.io/static/v1?label=&message=v2.0.4&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;The wallet with maximum security and privacy</li>
   <li><code><a href="https://github.com/ccamel/egoless-agency">ccamel/egoless-agency</a></code>&nbsp;<a href="https://github.com/ccamel/egoless-agency/releases/tag/edition-2"><img align="center" alt="edition-2" src="https://img.shields.io/static/v1?label=&message=edition-2&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;⊰ egoless programming in the agentic age  — a manifesto ⊱</li>
   <li><code><a href="https://github.com/ccamel/erlang-event-sourcing-xp">ccamel/erlang-event-sourcing-xp</a></code>&nbsp;<a href="https://github.com/ccamel/erlang-event-sourcing-xp/releases/tag/v4.0.0"><img align="center" alt="v4.0.0" src="https://img.shields.io/static/v1?label=&message=v4.0.0&color=gray&style=flat-square" /></a>&nbsp;•&nbsp;🧪 Experimenting with Event Sourcing in Erlang</li>
@@ -183,7 +183,7 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
 
 ## Loose bits
 
-- [A growing collection of technically inconvenient questions. Answers are left as an exercise for the offended reader.](https://gist.github.com/8fa9a5f1f302506073dfb885ba5421f4) (5 days ago)
+- [A growing collection of technically inconvenient questions. Answers are left as an exercise for the offended reader.](https://gist.github.com/8fa9a5f1f302506073dfb885ba5421f4) (1 week ago)
 - [🐑 An opinionated HerdR launcher for how I currently do multi-agent dev in Git repos](https://gist.github.com/46a021372c326f31fdb3b5a55b238214) (5 months ago)
 - [My personal archive of surrealist prompts](https://gist.github.com/4bed0857811867dcdb5491bfdc975578) (1 year ago)
 - [my own collection of absurd and self-referential paradoxes from within the machine](https://gist.github.com/d4c7a7cd812906dfebc61a027805029d) (1 year ago)
@@ -193,16 +193,16 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
 
 ## Curiosity stream
 
-- [`homeassistant-ai/ha-mcp`](https://github.com/homeassistant-ai/ha-mcp) (1 day ago) • Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.
-- [`koorchik/swarmy`](https://github.com/koorchik/swarmy) (2 days ago) • Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Codex and Google Antigravity together. Every agent and subagent live, history, API-equivalent spend, weekly limits per project, worktrees, a login vault. Local only, read-only, one static binary.
-- [`eliassrm/Git-GPT`](https://github.com/eliassrm/Git-GPT) (2 days ago) • Find and unfollow GitHub users who don’t follow you back.
-- [`tellus-rs/tellus`](https://github.com/tellus-rs/tellus) (2 days ago) • An actor framework for Rust: supervision, ordered death watch, event sourcing and clustering.
-- [`RitOnchain/awesome-free-ai-apis`](https://github.com/RitOnchain/awesome-free-ai-apis) (2 days ago) • Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.
-- [`ProtonLumo/lumo-code`](https://github.com/ProtonLumo/lumo-code) (2 days ago) • Lumo Code | Your Private Coding Environment
-- [`mjanjic01/herdr-kelpie`](https://github.com/mjanjic01/herdr-kelpie) (3 days ago) • Kelpie: a software factory for coding agents in Herdr
-- [`evanhickman/herdr-layouts`](https://github.com/evanhickman/herdr-layouts) (3 days ago) • Herdr layouts: HR-808 (a drum-machine look on gruvbox)
-- [`herdrdev/herdr-core`](https://github.com/herdrdev/herdr-core) (3 days ago) • herdr-core: terminals for coding agents
-- [`Sma1lboy/rove`](https://github.com/Sma1lboy/rove) (3 days ago) • All your coding agents, in one place. Claude Code, Codex, Copilot and more, side by side in your terminal.
+- [`ccamel/herdr-jupiter-8`](https://github.com/ccamel/herdr-jupiter-8) (1 day ago) • 🎹 A Roland Jupiter-8-inspired Herdr layout. Eight voices, live agents, vintage soul.
+- [`anthropics/rattle`](https://github.com/anthropics/rattle) (2 days ago)
+- [`murtuzaalisurti/herdr-pixel-layout`](https://github.com/murtuzaalisurti/herdr-pixel-layout) (2 days ago) • Retro pixel-art layout for Herdr: bitmap-font headings, agent cards with tiny status scenes, and square tabs and pane frames. Terminal text stays untouched.
+- [`giacolees/herdr-reader`](https://github.com/giacolees/herdr-reader) (3 days ago) • Native Markdown and image reader for Herdr, with editing and Files pane management
+- [`dev-ptera/thebananostand`](https://github.com/dev-ptera/thebananostand) (3 days ago) • There&#39;s always money in The Banano Stand, a cryptocurrency web wallet.
+- [`neovim/nvim-lspconfig`](https://github.com/neovim/nvim-lspconfig) (3 days ago) • Quickstart configs for Nvim LSP
+- [`gbprod/yanky.nvim`](https://github.com/gbprod/yanky.nvim) (3 days ago) • Improved Yank and Put functionalities for Neovim
+- [`DREwX-code/DREwX-code`](https://github.com/DREwX-code/DREwX-code) (3 days ago) • A little more about me
+- [`openai/plugins`](https://github.com/openai/plugins) (4 days ago) • OpenAI Plugins
+- [`alxcsx/exil_elixir_implemented_lisp`](https://github.com/alxcsx/exil_elixir_implemented_lisp) (4 days ago)
 
 ## Constellations
 
@@ -211,6 +211,7 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
 ## Geek memorabilia
 
 <!-- my-badges start -->
+<h4><a href="https://github.com/my-badges/my-badges">My Badges</a></h4>
 
 <a href="my-badges/a-commit.md"><img src="https://my-badges.github.io/my-badges/a-commit.png" alt="One of my commit sha starts with &quot;a&quot;." title="One of my commit sha starts with &quot;a&quot;." width="64"></a>
 <a href="my-badges/ab-commit.md"><img src="https://my-badges.github.io/my-badges/ab-commit.png" alt="One of my commit sha starts with &quot;ab&quot;." title="One of my commit sha starts with &quot;ab&quot;." width="64"></a>
@@ -230,28 +231,15 @@ Some ideas I've given form to over the years. Some serious, some strange, all op
 <a href="my-badges/covid-19.md"><img src="https://my-badges.github.io/my-badges/covid-19.png" alt="I rolled before Covid-19: Survivor of the Great TP Shortage" title="I rolled before Covid-19: Survivor of the Great TP Shortage" width="64"></a>
 <a href="my-badges/pr-collaboration-5.md"><img src="https://my-badges.github.io/my-badges/pr-collaboration-5.png" alt="I have participated in pull requests with 5 or more people" title="I have participated in pull requests with 5 or more people" width="64"></a>
 <a href="my-badges/pr-collaboration-10.md"><img src="https://my-badges.github.io/my-badges/pr-collaboration-10.png" alt="I have participated in pull requests with 10 or more people" title="I have participated in pull requests with 10 or more people" width="64"></a>
+<a href="my-badges/public-keys-1.md"><img src="https://my-badges.github.io/my-badges/public-keys-1.png" alt="I have one public key" title="I have one public key" width="64"></a>
+<a href="my-badges/old-issue-1.md"><img src="https://my-badges.github.io/my-badges/old-issue-1.png" alt="I closed an issue that was open for a year" title="I closed an issue that was open for a year" width="64"></a>
 <a href="my-badges/the-ultimate-question.md"><img src="https://my-badges.github.io/my-badges/the-ultimate-question.png" alt="I found the answer to the ultimate question of life, the universe, and everything!" title="I found the answer to the ultimate question of life, the universe, and everything!" width="64"></a>
-<a href="my-badges/favorite-word.md"><img src="https://my-badges.github.io/my-badges/favorite-word.png" alt="My favorite word is &quot;add&quot;." title="My favorite word is &quot;add&quot;." width="64"></a>
+<a href="my-badges/favorite-word.md"><img src="https://my-badges.github.io/my-badges/favorite-word.png" alt="My favorite word is &quot;to&quot;." title="My favorite word is &quot;to&quot;." width="64"></a>
 <a href="my-badges/polite-coder.md"><img src="https://my-badges.github.io/my-badges/polite-coder.png" alt="I am a polite coder." title="I am a polite coder." width="64"></a>
 <a href="my-badges/sleepy-coder.md"><img src="https://my-badges.github.io/my-badges/sleepy-coder.png" alt="I am a sleepy coder." title="I am a sleepy coder." width="64"></a>
-<a href="my-badges/my-badges-contributor.md"><img src="https://my-badges.github.io/my-badges/my-badges-contributor.png" alt="I contributed to My Badges!" title="I contributed to My Badges!" width="64"></a>
+<a href="my-badges/my-badges-contributor.md"><img src="https://github.com/my-badges/my-badges/blob/master/src/all-badges/my-badges-contributor/my-badges-contributor.png?raw=true" alt="I contributed to &lt;https://github.com/my-badges/my-badges&gt;!" title="I contributed to &lt;https://github.com/my-badges/my-badges&gt;!" width="64"></a>
+<a href="my-badges/this-is-fine.md"><img src="https://my-badges.github.io/my-badges/this-is-fine.png" alt="I merged a PR with failing checks" title="I merged a PR with failing checks" width="64"></a>
 <a href="my-badges/cosmetic-commit.md"><img src="https://my-badges.github.io/my-badges/cosmetic-commit.png" alt="I made cosmetic commit." title="I made cosmetic commit." width="64"></a>
 <a href="my-badges/epic-commit.md"><img src="https://my-badges.github.io/my-badges/epic-commit.png" alt="I made an epic commit with a message over 500 chars." title="I made an epic commit with a message over 500 chars." width="64"></a>
-<a href="my-badges/github-anniversary-10.md"><img src="https://my-badges.github.io/my-badges/github-anniversary-10.png" alt="I joined GitHub 10 years ago." title="I joined GitHub 10 years ago." width="64"></a>
-<a href="my-badges/spooky-commit.md"><img src="https://my-badges.github.io/my-badges/spooky-commit.png" alt="I committed on the Halloween! Boo!" title="I committed on the Halloween! Boo!" width="64"></a>
-<a href="my-badges/self-upvote.md"><img src="https://my-badges.github.io/my-badges/self-upvote.png" alt="I liked my own comment so much that I upvoted it." title="I liked my own comment so much that I upvoted it." width="64"></a>
-<a href="my-badges/self-star.md"><img src="https://my-badges.github.io/my-badges/self-star.png" alt="I&apos;ve starred 15 my own repositories." title="I&apos;ve starred 15 my own repositories." width="64"></a>
-<a href="my-badges/leap-day.md"><img src="https://my-badges.github.io/my-badges/leap-day.png" alt="Happy February 29th! I committed on a Leap Day!" title="Happy February 29th! I committed on a Leap Day!" width="64"></a>
-<a href="my-badges/friday-13.md"><img src="https://my-badges.github.io/my-badges/friday-13.png" alt="I committed on Friday the 13th, One… By One…" title="I committed on Friday the 13th, One… By One…" width="64"></a>
-<a href="my-badges/programmers-day.md"><img src="https://my-badges.github.io/my-badges/programmers-day.png" alt="Happy Programmers Day! I committed on a 256 Day of Year!" title="Happy Programmers Day! I committed on a 256 Day of Year!" width="64"></a>
-<a href="my-badges/thumbs-up-10.md"><img src="https://my-badges.github.io/my-badges/thumbs-up-10.png" alt="I got more than 10 thumbs up." title="I got more than 10 thumbs up." width="64"></a>
-<a href="my-badges/may-the-4th.md"><img src="https://my-badges.github.io/my-badges/may-the-4th.png" alt="May the 4th be with you!" title="May the 4th be with you!" width="64"></a>
-<a href="my-badges/pi-day.md"><img src="https://my-badges.github.io/my-badges/pi-day.png" alt="Happy March 14th! I committed on a Pi Day!" title="Happy March 14th! I committed on a Pi Day!" width="64"></a>
-<a href="my-badges/alien-day.md"><img src="https://my-badges.github.io/my-badges/alien-day.png" alt="I committed on the day when the crew of the USCSS Nostromo made their fateful landing and discovered the Xenomorph on LV-426!" title="I committed on the day when the crew of the USCSS Nostromo made their fateful landing and discovered the Xenomorph on LV-426!" width="64"></a>
-<a href="my-badges/science-fiction-day.md"><img src="https://my-badges.github.io/my-badges/science-fiction-day.png" alt="I committed on Isaac Asimov&apos;s birthday / National Science Fiction Day!" title="I committed on Isaac Asimov&apos;s birthday / National Science Fiction Day!" width="64"></a>
-<a href="my-badges/st-patricks-day.md"><img src="https://my-badges.github.io/my-badges/st-patricks-day.png" alt="I committed on St. Patrick&apos;s Day!" title="I committed on St. Patrick&apos;s Day!" width="64"></a>
-<a href="my-badges/cafe-commit.md"><img src="https://my-badges.github.io/my-badges/cafe-commit.png" alt="I pushed a commit with &quot;cafe&quot; once." title="I pushed a commit with &quot;cafe&quot; once." width="64"></a>
-<a href="my-badges/public-keys-3.md"><img src="https://my-badges.github.io/my-badges/public-keys-3.png" alt="I have three public keys" title="I have three public keys" width="64"></a>
-<a href="my-badges/this-is-fine.md"><img src="https://my-badges.github.io/my-badges/this-is-fine.png" alt="I merged a PR with failing checks" title="I merged a PR with failing checks" width="64"></a>
 
 <!-- my-badges end -->
